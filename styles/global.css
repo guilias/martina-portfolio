@@ -1,0 +1,106 @@
+:root{
+    --color-red: #E3646E;
+    --color-purple: #BB72E9;
+    --color-green: #82BC4F;
+    --color-blue: #3996DB;
+    --color-yellow: #EABD5F;
+
+    --color-gray-100: #E2E4E9;
+    --color-gray-200: #C0C4CE;
+    --color-gray-300: #878EA1;
+    --color-gray-400: #292C34;
+    --color-gray-500: #16181D;
+    --color-gray-600: #0D0E11;
+
+    --font-asap: "Asap", sans-serif;
+    --font-maven: "Maven Pro", sans-serif;
+    --font-inconsolata: "Inconsolata", monospace;
+
+    --fs-title-lg: 3.5rem;    /* 56px */
+    --fs-title-md: 1.5rem;    /* 24px */
+    --fs-title-sm: 1rem;      /* 16px */
+    --fs-subtitle: 1.25rem;   /* 20px */
+    --fs-text-md: 1rem;       /* 16px */
+    --fs-text-sm: 0.875rem;   /* 14px */
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: var(--font-maven);
+    font-size: var(--fs-text-sm);
+    color: var(--color-gray-200);
+    line-height: 1.4;
+    background-color: var(--color-gray-600);
+    
+}
+
+.monospace-heading{
+    font-family: var(--font-inconsolata);
+    font-size: var(--fs-title-sm);
+    text-align: center;
+    color: var(--color-red);
+}
+
+.monospace-heading--purple{
+    font-family: var(--font-inconsolata);
+    font-size: var(--fs-title-sm);
+    text-align: center;
+    color: var(--color-purple);
+}
+
+.section-tagline{
+    font-family: var(--font-asap);
+    font-size: var(--fs-title-md);
+    text-align: center;
+    color: var(--color-gray-100);
+}
+
+.main-title{
+    font-family: var(--font-asap);
+    font-size: var(--fs-title-lg);
+    text-align: center;
+    color: var(--color-gray-100);
+}
+
+.card-title{
+    font-family: var(--font-asap);
+    font-size: var(--fs-title-sm);
+    color: var(--color-gray-100);
+}
+
+.cards-list--inline{
+    list-style: none;
+    display: flex;
+    justify-content: space-around;
+}
+
+.cards-list--block{
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.cards-list__item{
+    background-color: var(--color-gray-400);
+    padding-block: 0.5rem;
+    padding-inline: 1rem;
+    border-radius: 2rem;
+}
+
+.projects-section{
+    display: grid;
+}
+
+.projects-section__item{
+    background-color: var(--color-gray-400);
+    padding: 1rem;
+    border-radius: 0.8rem;
+    margin: 1rem;
+}
+
