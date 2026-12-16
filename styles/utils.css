@@ -1,10 +1,15 @@
 .container{
-    max-width: 1280px;
+    max-width: 80rem;
     margin-inline: auto;
 }
 
 .container--inner{
-    max-width: 720px;
+    max-width: 45rem;
+    margin-inline: auto;
+}
+
+.container--inner--wider-margin{
+    max-width: 74rem;
     margin-inline: auto;
 }
 
@@ -12,6 +17,10 @@
     display: flex;
     flex-direction: column;
     align-items: center;
+}
+
+.margin-left-auto{
+    margin-left: auto;
 }
 
 .center-text{
@@ -26,3 +35,62 @@
     margin-bottom: 3rem;
 }
 
+.top-margin-big{
+    margin-top: 6rem;
+}
+
+.bottom-margin-big{
+    margin-bottom: 6rem;
+}
+
+.top-margin--small{
+    margin-top: 1rem;
+}
+
+.top-margin--smaller{
+    margin-top: 0.75rem;
+}
+
+.bottom-margin--small{
+    margin-bottom: 1rem;
+}
+
+.bottom-margin--smaller{
+    margin-bottom: 0.75rem;
+}
+
+.top-padding{
+    padding-top: 6rem;
+}
+
+.bottom-padding{
+    padding-bottom: 6rem;
+}
+
+.rounded-borders{
+    border-radius: 8px;
+}
+
+.red-text{
+    color: var(--color-red);
+}
+
+.blue-text{
+    color: var(--color-blue);
+}
+
+.yellow-text{
+    color: var(--color-yellow);
+}
+
+.green-text{
+    color: var(--color-green);
+}
+
+.purple-text{
+    color: var(--color-purple);
+}
+
+.gray-text-300{
+    color: var(--color-gray-300);
+}

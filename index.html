@@ -17,84 +17,104 @@
         
         <main>
 
-            <section class="flex-center">
+            <section class="flex-center intro top-padding">
 
-                <div class="container">
-                    <p class="top-margin center-text">Hello World! Meu nome é <b>Martina Santos</b> e sou</p>
-                    <h1 class="main-title">Desenvolvedora Fullstack</h1>
-                    <p class="bottom-margin center-text container--inner">Transformo necessidades em aplicações reais, evolventes e funcionais. Desenvolvo sistemas através da minha paixão 
+                <div class="container flex-center">
+
+                    <div class="avatar bottom-margin--small">
+                        <img src="./assets/img/avatar.png" 
+                        alt="Foto de Martina Santos, mulher branca, de cabelos castanahos, olhos verdes e um lenço na cabeça."
+                        class="avatar__picture">
+                    </div>
+
+                    <p class="top-margin--small center-text">Hello World! Meu nome é <b class="red-text">Martina Santos</b> e sou</p>
+                    <h1 class="main-title top-margin--smaller bottom-margin--small">Desenvolvedora Fullstack</h1>
+                    <p class="bottom-margin center-text container--inner gray-text-300">Transformo necessidades em aplicações reais, evolventes e funcionais. Desenvolvo sistemas através da minha paixão 
                     pela tecnologia, contribuindo com soluções inovadoras e eficazes para desafios complexos.</p>
                     <ul class="cards-list--inline container--inner"> <!-- tecnologias -->
                         <li class="cards-list__item">
-                            <span></span>
+                            <span class="flex-center icon" style="--icon: url('../assets/icons/GitHub.svg')"></span>
                             <p>GitHub</p>
                         </li>
                         <li class="cards-list__item">
-                            <span></span>
+                            <span class="flex-center icon red-text" style="--icon: url('../assets/icons/HTML.svg')"></span>
                             <p>HTML</p>
                         </li>
                         <li class="cards-list__item">
-                            <span></span>
+                            <span class="flex-center icon blue-text" style="--icon: url('../assets/icons/CSS.svg')"></span>
                             <p>CSS</p>
                         </li>
                         <li class="cards-list__item">
-                            <span></span>
+                              <span class="flex-center icon yellow-text" style="--icon: url('../assets/icons/Javascript.svg')"></span>
                             <p>Javascript</p>
                         </li>
                         <li class="cards-list__item">
-                            <span></span>
+                            <span class="flex-center icon blue-text" style="--icon: url('../assets/icons/React.svg')"></span>
                             <p>React</p>
                         </li>
                         <li class="cards-list__item">
-                            <span></span>
+                            <span class="flex-center icon green-text" style="--icon: url('../assets/icons/Node.js.svg')"></span>
                             <p>Node.js</p>
                         </li>
                     </ul>
+                    <span class="flex-center icon top-padding bottom-padding" style="--icon: url('../assets/icons/CaretDoubleDown.svg')"></span>
                 </div>
             </section>
 
-            <section class="flex-center">
+            <section class="flex-center projects bottom-padding">
                 <div class="container">
-                    <h2 class="monospace-heading top-margin">Meu trabalho</h2>
+                    <h2 class="monospace-heading">Meu trabalho</h2>
                     <h3 class="section-tagline bottom-margin">Veja os projetos em destaque</h3>
-                    <div class="projects-section"> <!-- vou aplicar um display grid-->
+                    <div class="projects-section container--inner--wider-margin">
                         <article class="projects-section__item">
-                            <div></div>
+                            <div class="bottom-margin--small">
+                                <img src="./assets/img/Thumbnail_Project-01.png" class="rounded-borders" alt="">
+                            </div>
                             <div>
                                 <h4 class="card-title">Travelgram</h4>
                                 <p>Rede social onde as pessoas mostram os registros de suas viagens pelo mundo.</p>
                             </div>
                         </article>
                         <article class="projects-section__item">
-                            <div></div>
+                            <div class="bottom-margin--small">
+                                <img src="./assets/img/Thumbnail_Project-02.png" class="rounded-borders" alt="">
+                            </div>
                             <div>
                                 <h4 class="card-title">Tech News</h4>
                                 <p>Homepage de um portal de notícias sobre a área de tecnologia.</p>
                             </div>
                         </article>
                         <article class="projects-section__item">
-                            <div></div>
+                            <div class="bottom-margin--small">
+                                <img src="./assets/img/Thumbnail_Project-03.png" class="rounded-borders" alt="">
+                            </div>
                             <div>
                                 <h4 class="card-title">Página de receita</h4>
                                 <p>Página com o passo a passo de uma receita para cupcakes.</p>
                             </div>
                         </article>
                         <article class="projects-section__item">
-                            <div></div>
+                            <div class="bottom-margin--small">
+                                <img src="./assets/img/Thumbnail_Project-04.png" class="rounded-borders" alt="">
+                            </div>
                             <div>
                                 <h4 class="card-title">Zingen</h4>
                                 <p>Landing Page completa e responsiva de um aplicativo de Karaokê.</p>
                             </div>
                         </article>
                         <article class="projects-section__item">
-                            <div></div>
+                            <div class="bottom-margin--small">
+                                <img src="./assets/img/Thumbnail_Project-05.png" class="rounded-borders" alt="">
+                            </div>
                             <div>
                                 <h4 class="card-title">Refund</h4>
                                 <p>Um sistema para pedido e acompanhamento de reembolso.</p>
                             </div>
                         </article>
                         <article class="projects-section__item">
-                            <div></div>
+                            <div class="bottom-margin--small">
+                                <img src="./assets/img/Thumbnail_Project-06.png" class="rounded-borders" alt="">
+                            </div>
                             <div>
                                 <h4 class="card-title">Página de turismo</h4>
                                 <p>Página com as principais informações para quem quer viajar para Busan.</p>
@@ -104,29 +124,32 @@
                 </div>
             </section>
 
-            <section class="flex-center">
+            <section class="flex-center top-padding bottom-padding">
                 <div class="container">
-                    <h2 class="monospace-heading top-margin">Meus serviços</h2>
+                    <h2 class="monospace-heading">Meus serviços</h2>
                     <h3 class="section-tagline bottom-margin">Como posso ajudar o seu negócio</h3>
                     <div class="services-section">
                         <div class="services-section__item">
                             <div></div>
                             <div>
-                                <h4>Websites e Aplicativos</h4>
+                                <span class="icon-bigger purple-text bottom-margin--smaller" style="--icon: url('../assets/icons/Devices.svg')"></span>
+                                <h4 class="card-title">Websites e Aplicativos</h4>
                                 <p>Desenvolvimento de interfaces.</p>
                             </div>
                         </div>
                         <div class="services-section__item">
                             <div></div>
                             <div>
-                                <h4>API e Banco de Dados</h4>
+                                <span class="icon-bigger yellow-text bottom-margin--smaller" style="--icon: url('../assets/icons/Harddrives.svg')"></span>
+                                <h4 class="card-title">API e Banco de Dados</h4>
                                 <p>Criação de serviços de sistema.</p>
                             </div>
                         </div>
                         <div class="services-section__item">
                             <div></div>
                             <div>
-                                <h4>DevOps</h4>
+                                <span class="icon-bigger green-text bottom-margin--smaller" style="--icon: url('../assets/icons/Infinity.svg')"></span>
+                                <h4 class="card-title">DevOps</h4>
                                 <p>Gestão e infraestrutura de aplicação.</p>
                             </div>
                         </div>
@@ -137,31 +160,31 @@
         </main>
 
         <footer>
-            <section flex-center>
+            <section class="flex-center contacts top-padding bottom-padding">
                 <div class="container">
-                    <h2 class="monospace-heading--purple top-margin">Contato</h2>
-                    <h3 class="section-tagline bottom-margin">Gostou do meu trabalho?</h3>
-                    <p class="center-text">Entre em contato ou acompanhe as minhas redes sociais!</p>
+                    <h2 class="monospace-heading--purple">Contato</h2>
+                    <h3 class="section-tagline">Gostou do meu trabalho?</h3>
+                    <p class="center-text bottom-margin">Entre em contato ou acompanhe as minhas redes sociais!</p>
                     <ul class="cards-list--block"> <!-- meios de contato -->
-                        <li class="cards-list__item">
-                            <span></span>
+                        <li class="cards-list__item--contact">
+                            <span class="icon" style="--icon: url('../assets/icons/LinkedinLogo.svg')"></span>
                             <p>Linkedin</p>
-                            <span></span>
+                            <span class="icon blue-text margin-left-auto" style="--icon: url('../assets/icons/ArrowUpRight.svg')"></span>
                         </li>
-                        <li class="cards-list__item">
-                            <span></span>
+                        <li class="cards-list__item--contact">
+                            <span class="icon" style="--icon: url('../assets/icons/InstagramLogo.svg')"></span>
                             <p>Instagram</p>
-                            <span></span>
+                            <span class="icon blue-text margin-left-auto" style="--icon: url('../assets/icons/ArrowUpRight.svg')"></span>
                         </li>
-                        <li class="cards-list__item">
-                            <span></span>
+                        <li class="cards-list__item--contact">
+                            <span class="icon" style="--icon: url('../assets/icons/GithubLogo.svg')"></span>
                             <p>Github</p>
-                            <span></span>
+                            <span class="icon blue-text margin-left-auto" style="--icon: url('../assets/icons/ArrowUpRight.svg')"></span>
                         </li>
-                        <li class="cards-list__item">
-                            <span></span>
+                        <li class="cards-list__item--contact">
+                            <span class="icon" style="--icon: url('../assets/icons/EnvelopeSimple.svg')"></span>
                             <p>E-mail</p>
-                            <span></span>
+                            <span class="icon blue-text margin-left-auto" style="--icon: url('../assets/icons/ArrowUpRight.svg')"></span>
                         </li>
                     </ul>
                 </div>
